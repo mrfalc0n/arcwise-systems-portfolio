@@ -1,0 +1,31 @@
+# Local/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+secrets/
+private/
+
+# Client/private material
+data/private/
+client-data/
+client-reports/
+raw-exports/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# Build outputs
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+*.pyc

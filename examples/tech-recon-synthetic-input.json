@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "client_name": "Meridian Field Services",
+    "industry": "Field services",
+    "employees": 32,
+    "audit_period": "January 2026 - March 2026",
+    "synthetic": true
+  },
+  "transactions": [
+    {
+      "date": "2026-01-03",
+      "description": "MSFT*OFFICE365 E5",
+      "amount": 704.0,
+      "source_type": "Credit Card",
+      "source_id": "visa"
+    },
+    {
+      "date": "2026-02-03",
+      "description": "MSFT*OFFICE365 E5",
+      "amount": 704.0,
+      "source_type": "Credit Card",
+      "source_id": "visa"
+    },
+    {
+      "date": "2026-03-03",
+      "description": "MSFT*OFFICE365 E5",
+      "amount": 704.0,
+      "source_type": "Credit Card",
+      "source_id": "visa"
+    },
+    {
+      "date": "2026-01-08",
+      "description": "DROPBOX*BUSINESS",
+      "amount": 216.0,
+      "source_type": "Credit Card",
+      "source_id": "visa"
+    },
+    {
+      "date": "2026-01-18",
+      "description": "DROPBOX SIGN MONTHLY",
+      "amount": 45.0,
+      "source_type": "Accounting Export",
+      "source_id": "ledger"
+    },
+    {
+      "date": "2026-01-23",
+      "description": "DGTL CLOUD SERVICE 4812",
+      "amount": 79.0,
+      "source_type": "Credit Card",
+      "source_id": "visa"
+    }
+  ]
+}
