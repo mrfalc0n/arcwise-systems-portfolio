@@ -8,7 +8,7 @@ Arcwise Web is the public-facing layer for positioning, trust, intake, and proof
 
 - Explain Arcwise in plain English.
 - Route visitors toward the right diagnostic path.
-- Clarify the difference between Fractional CTO support, Tech Recon, and Ops Recon.
+- Clarify the difference between AI Solutions Architect support, Tech Recon, and Ops Recon.
 - Show founder credibility without overexposing private work.
 - Provide intake paths for interested business owners.
 
@@ -25,7 +25,7 @@ The website turns that message into offer pages, resource pages, proof-of-work m
 
 | Offer | Purpose |
 |---|---|
-| Fractional CTO | Ongoing technology leadership without a full-time executive hire. |
+| AI Solutions Architect | Practical AI, systems, and technology leadership without a full-time executive hire. |
 | Tech Recon | Spend/vendor diagnostic for tool sprawl, waste, overlap, and technology ownership gaps. |
 | Ops Recon | Operational workflow diagnostic driven by stakeholder input and synthesis. |
 
@@ -61,9 +61,3 @@ For a solo founder, scattered content becomes operational drag. A source-idea sy
 - Productized service positioning.
 - Reusable content architecture.
 - Separation of public marketing, private outreach, and client delivery.
-
----
-Author: ChatGPT / OpenAI  
-Model: GPT-5  
-Created: 2026-05-19 23:27 EDT  
-Lineage: original, derived from sanitized Arcwise Web and Arcwise OS materials

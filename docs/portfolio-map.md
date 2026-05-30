@@ -32,9 +32,3 @@ The Arcwise system has four clean layers:
 4. **Business operating system** - content, outreach, offers, and reusable workflow contracts.
 
 The result is a small consulting business that behaves less like scattered freelance work and more like a deliberately designed product/service platform.
-
----
-Author: ChatGPT / OpenAI  
-Model: GPT-5  
-Created: 2026-05-19 23:27 EDT  
-Lineage: original, derived from sanitized Arcwise working materials

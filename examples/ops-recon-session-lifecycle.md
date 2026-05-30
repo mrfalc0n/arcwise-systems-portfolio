@@ -24,9 +24,3 @@ A 35-person services business has grown through manual workarounds. Leadership s
 ## Design Principle
 
 The client report and internal strategy brief are intentionally separate. The client gets clarity. Arcwise gets an execution map.
-
----
-Author: ChatGPT / OpenAI  
-Model: GPT-5  
-Created: 2026-05-19 23:27 EDT  
-Lineage: original, derived from sanitized Arcwise Ops Recon workflow patterns

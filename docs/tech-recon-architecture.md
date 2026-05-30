@@ -80,9 +80,3 @@ Public examples use synthetic data only.
 - Review-gated AI assistance.
 - Evidence-based recommendations.
 - Practical SMB technology strategy.
-
----
-Author: ChatGPT / OpenAI  
-Model: GPT-5  
-Created: 2026-05-19 23:27 EDT  
-Lineage: original, derived from sanitized Arcwise Tech Recon architecture

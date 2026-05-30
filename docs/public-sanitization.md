@@ -39,9 +39,3 @@ Before adding material here:
 This repo should make the work easier to understand, not easier to exploit.
 
 That means public examples should communicate competence without leaking private context. Elegant paranoia, basically. The useful kind.
-
----
-Author: ChatGPT / OpenAI  
-Model: GPT-5  
-Created: 2026-05-19 23:27 EDT  
-Lineage: original

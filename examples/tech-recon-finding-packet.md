@@ -35,9 +35,3 @@ Spend patterns suggest overlap, but usage data is required before calling either
 - Check renewal terms.
 - Confirm whether migration effort would outweigh savings.
 - Remove or soften claim if owner context contradicts the spend signal.
-
----
-Author: ChatGPT / OpenAI  
-Model: GPT-5  
-Created: 2026-05-19 23:27 EDT  
-Lineage: original, synthetic example derived from Tech Recon workflow rules

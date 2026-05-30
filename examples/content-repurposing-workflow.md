@@ -21,9 +21,3 @@ Small businesses often accumulate tools faster than they assign ownership. The p
 ## Operating Rule
 
 One idea can move across channels, but claims must stay calibrated. Public copy should teach. Outreach should invite conversation. Client delivery should be evidence-based.
-
----
-Author: ChatGPT / OpenAI  
-Model: GPT-5  
-Created: 2026-05-19 23:27 EDT  
-Lineage: original, derived from sanitized Arcwise content workflow patterns

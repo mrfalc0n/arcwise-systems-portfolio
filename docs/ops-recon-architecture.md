@@ -75,9 +75,3 @@ flowchart LR
 - Using AI synthesis in a controlled workflow.
 - Keeping human judgment in the delivery loop.
 - Turning an intangible consulting service into a repeatable operating process.
-
----
-Author: ChatGPT / OpenAI  
-Model: GPT-5  
-Created: 2026-05-19 23:27 EDT  
-Lineage: original, derived from sanitized Arcwise Ops Recon architecture
